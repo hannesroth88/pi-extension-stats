@@ -1,0 +1,27 @@
+# NOTICE
+
+This project is a derivative work.
+
+## Original work
+
+- Project: `pi-context-usage`
+- Source: https://github.com/championswimmer/pi-context-usage
+- Author: championswimmer (Arnav Gupta)
+- License: ISC (declared in the upstream `package.json`)
+
+The following files are copied from the upstream project, with minor
+modifications:
+
+- `src/index.ts`
+- `src/context/index.ts`
+- `src/context/grid.ts`
+- `src/context/tokens.ts`
+- `src/context/breakdown.ts`
+
+The upstream `release.ts` (npm-publish workflow) was intentionally omitted.
+
+## Additions in this fork
+
+- `src/context/cache.ts` — prompt-cache hit-rate computation.
+- `src/status.ts` — always-on footer segment showing the live cache hit rate.
+- Cache hit-rate line added to the `/context` and `/context details` output.

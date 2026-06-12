@@ -1,0 +1,35 @@
+{
+  "name": "pi-extension-stats",
+  "version": "1.0.0",
+  "description": "Pi extension: context window usage visualization plus an always-on prompt-cache hit-rate footer.",
+  "keywords": [
+    "pi",
+    "pi-package",
+    "pi-extension",
+    "context",
+    "cache"
+  ],
+  "license": "ISC",
+  "type": "module",
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}
